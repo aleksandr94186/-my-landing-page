@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Лендинг</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать на наш сайт!</h1>
+        <p>Мы предлагаем лучшие решения для вашего бизнеса.</p>
+        <a href="#services" class="cta">Узнать больше</a>
+    </header>
+    
+    <section id="about">
+        <h2>О нас</h2>
+        <p>Мы - команда профессионалов, которая предоставляет высококачественные услуги по доступным ценам.</p>
+    </section>
+
+    <section id="services">
+        <h2>Наши услуги</h2>
+        <div class="service-item">
+            <img src="images/service1.jpg" alt="Услуга 1">
+            <h3>Услуга 1</h3>
+            <p>Описание услуги 1.</p>
+        </div>
+        <div class="service-item">
+            <img src="images/service2.jpg" alt="Услуга 2">
+            <h3>Услуга 2</h3>
+            <p>Описание услуги 2.</p>
+        </div>
+        <div class="service-item">
+            <img src="images/service3.jpg" alt="Услуга 3">
+            <h3>Услуга 3</h3>
+            <p>Описание услуги 3.</p>
+        </div>
+    </section>
+
+    <section id="videos">
+        <h2>Наши видео</h2>
+        <video width="320" height="240" controls>
+            <source src="videos/video1.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+    </section>
+
+    <section id="contact">
+        <h2>Контакты</h2>
+        <p>Email: example@example.com</p>
+        <p>Телефон: +7 123 456 7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Моя компания</p>
+    </footer>
+</body>
+</html>
